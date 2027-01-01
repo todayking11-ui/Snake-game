@@ -1,4 +1,4 @@
-# Snake-game```html
+index.html```html
 <!DOCTYPE html>
 <html lang="th">
 <head>
